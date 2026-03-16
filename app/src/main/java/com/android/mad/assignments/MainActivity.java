@@ -11,3 +11,5 @@ public class MainActivity extends Activity {
         setContentView(R.layout.activity_main);
     }
 }
+
+// Лаб 1: репозиториц склонирован и проект запущен
